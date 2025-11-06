@@ -1,0 +1,5 @@
+101,Aman Sharma,MCA,85
+102,Priya Kaur,BCA,90
+103,Rohit Singh,MBA,78
+104,Simran Gill,M.Sc,88
+105,Jaspreet Singh,MCA,95
